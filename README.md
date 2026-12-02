@@ -1,5 +1,8 @@
 # textual-editor
 
+**English** | [Português (Brasil)](docs/README.pt-BR.md)
+
+
 A visual, drag-and-drop interface builder for [Textual](https://github.com/Textualize/textual),
 in the spirit of Swing's GUI builder (NetBeans Matisse): pick widgets from a palette, drag them
 on to the screen, move and resize them with the mouse, edit their properties, and export a
